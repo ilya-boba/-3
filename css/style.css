@@ -1,0 +1,13 @@
+@import "../css/normalize.css";
+@import "adaptive_font_scale.css";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap');
+
+@import "../css/header.css";
+@import "../css/main.css";
+@font-face {
+	font-family: "Roboto";
+	src: url("../font/Roboto.ttf") format("ttf");
+}
+
+
+
